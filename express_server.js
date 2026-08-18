@@ -24,9 +24,9 @@ app.use(cors())
 app.use(express.static('dist'))
 app.use(express.json()) //middleware to covt json to obj
 
-app.get('/', (request, response) => {
-  response.send('<h1>Welcome to Landing Page</h1>')
-})
+// app.get('/', (request, response) => {
+//   response.send('<h1>Welcome to Landing Page</h1>')
+// })
 
 app.get('/api/notes', (request, response) => {
 //   response.send(JSON.stringify(notes))  by def sets to text/html which can lead to parsing issue
