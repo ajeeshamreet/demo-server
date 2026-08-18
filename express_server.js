@@ -21,6 +21,7 @@ let notes = [
 ]
 
 app.use(cors())
+app.use(express.static('dist'))
 app.use(express.json()) //middleware to covt json to obj
 
 app.get('/', (request, response) => {
